@@ -1,0 +1,5 @@
+{
+  "name": "FitTrack AI",
+  "description": "An intelligent application to log your workouts, nutrition, and feelings. It features a built-in exercise timer and uses AI to generate personalized workout plans like Push/Pull/Legs, Upper/Lower, and Hybrid splits.",
+  "requestFramePermissions": []
+}
